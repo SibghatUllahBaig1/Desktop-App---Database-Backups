@@ -1,0 +1,11 @@
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/win-x64/publish/DatabaseBackupApp.pdb
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/win-x64/publish/av_libglesv2.dll
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/win-x64/publish/libHarfBuzzSharp.dll
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/win-x64/publish/Microsoft.Data.SqlClient.SNI.dll
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/win-x64/publish/comerr64.dll
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/win-x64/publish/gssapi64.dll
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/win-x64/publish/k5sprt64.dll
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/win-x64/publish/krb5_64.dll
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/win-x64/publish/krbcc64.dll
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/win-x64/publish/libSkiaSharp.dll
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/win-x64/publish/DatabaseBackupApp.exe

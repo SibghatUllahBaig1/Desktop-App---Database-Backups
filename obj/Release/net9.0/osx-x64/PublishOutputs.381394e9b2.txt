@@ -1,0 +1,5 @@
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/osx-x64/publish/DatabaseBackupApp.pdb
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/osx-x64/publish/libAvaloniaNative.dylib
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/osx-x64/publish/libHarfBuzzSharp.dylib
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/osx-x64/publish/libSkiaSharp.dylib
+/Users/apple/Documents/Test Projects/Desktop App/bin/Release/net9.0/osx-x64/publish/DatabaseBackupApp
